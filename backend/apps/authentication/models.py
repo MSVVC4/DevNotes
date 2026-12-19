@@ -2,10 +2,8 @@ from django.db import models
 from django.utils.translation import gettext as _
 from django.contrib.auth.models import AbstractUser
 from apps.core.models import BaseModel
-from apps.core.choices import UserTypeChoices, LifeTimeChoices
+from apps.core.choices import LifeTimeChoices
 from apps.core.utils import upload_to
-from .managers import UserManager
-
 
 
 class User(AbstractUser):

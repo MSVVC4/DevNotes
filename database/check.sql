@@ -1,4 +1,4 @@
--- Проверка установленной базы в pgAdmin. Запросы только читают данные.
+-- Проверка бд в pgadmin, read-only
 SELECT current_database() AS database_name, current_setting('server_version') AS pg_version,
        (SELECT count(*) FROM information_schema.tables
          WHERE table_schema = 'public' AND table_type = 'BASE TABLE') AS tables,
@@ -11,7 +11,7 @@ SELECT (SELECT count(*) FROM public.authentication_user) AS users,
        (SELECT count(*) FROM public.posts_postviews) AS views,
        (SELECT count(*) FROM public.posts_vote) AS votes;
 
--- У одной статьи может быть несколько просмотров и несколько реакций.
+-- Тест запрос на кол-во просмотров и реакций на статью
 SELECT p.id, p.title AS "Статья", c.title AS "Категория",
        p.read_time AS "Минут на чтение",
        count(DISTINCT v.id) AS "Просмотры",
