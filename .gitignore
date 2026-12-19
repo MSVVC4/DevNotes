@@ -1,0 +1,10 @@
+.venv/
+**/__pycache__/
+*.pyc
+backend/.env
+backend/media/
+database/devnotes.sql
+*.sqlite3
+*.dump
+node_modules/
+*.log

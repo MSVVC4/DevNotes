@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 460" fill="none">
+ <title>Кот в наушниках пишет код за ноутбуком</title>
+ <style>@media (prefers-color-scheme: dark) { .doodle { stroke: #c9c1ef } .shadow { fill: #8276aa } }</style>
+ <defs>
+   <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+     <circle cx="2" cy="2" r="1.15" fill="#322165" opacity=".45"/>
+   </pattern>
+   <path id="shine" d="M0-20Q2.7-3 16 0 2.7 2 0 20-3 2-16 0-3-3 0-20Z"/>
+ </defs>
+ <path fill="#eae6ff" d="M141 393C81 356 44 260 111 188c39-43 110-26 176-76 70-52 150-45 202 20 61 78 46 182-33 261Z"/>
+ <path fill="url(#dots)" opacity=".55" d="M104 285C77 211 130 154 222 167l-12 79zm297-30 98-59q34 104-54 157z"/>
+ <ellipse class="shadow" cx="288" cy="402" rx="228" ry="15" fill="#d9d3f7"/>
+ <g stroke="#211f31" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+   <!-- Tail and jacket -->
+   <path d="M412 377c55-3 76-16 70-44-11-40 1-67 34-77 16-5 28 17 10 28-17 9-19 17-11 45 12 51-34 74-102 69Z" fill="#fffdf8"/>
+   <path d="M508 260q9 5 12 18l7 4q16-10 5-23-8-10-24 1ZM482 326l16-1-14 12M480 309l13 3-11-13" fill="#242132" stroke-width="3"/>
+   <path d="M282 239C243 272 220 335 227 396H465c-1-58-18-125-73-154z" fill="#8267fa"/>
+   <path d="M386 282q60 66 40 112h39q-2-75-45-127z" stroke="none" fill="#6346de"/>
+   <path d="M371 237q51-14 70 4c18 17 8 44-15 58-19-19-42-10-66-1-42 17-83 9-89-17z" fill="#795bf3"/>
+   <path d="M394 269q-17 14-50 26m-3 3-2 26m2 0-2 3m-31-30-4 17" stroke-width="4"/>
+   <path d="M382 318c-3 22-12 38-42 40l3 38h80c14-9 13-34-1-52" fill="#967dff"/>
+   <path d="M383 352c17 3 19 29 9 44h-50l-5-38q24 1 46-6z" fill="#6848e7"/>
+   <path d="M381 354c-19-16-64-12-72 3-4 7-4 26 15 27h50c11-7 12-19 7-30Z" fill="#fffcf3"/>
+   <path d="M361 369q-6 2-5 12m-13-13q-4 2-5 11" stroke-width="3.3"/>
+   <!-- Headphones, left side -->
+   <path d="M193 168C177-1 437-13 433 169l-18 4C415 14 192 41 211 164z" fill="#7553f5"/>
+   <path d="M220 90Q247 44 305 44" stroke="#bbacff" stroke-width="4"/>
+   <rect x="176" y="143" width="55" height="90" rx="26" fill="#251e37"/>
+   <rect x="171" y="154" width="34" height="65" rx="17" fill="#8464fa"/>
+   <!-- Face -->
+   <path d="M207 144c-7-27-4-79 7-89 10-10 51 24 65 38 22-4 46-3 73 4 18-15 49-41 61-37 12 5 10 67 5 88 16 26 12 62-1 85-28 47-148 58-199 26-31-19-36-54-28-81q5-19 17-34Z" fill="#fffdf7"/>
+   <path d="M205 132q-6-61 10-77c10-7 40 18 64 38-20 1-34 20-38 35q-7 20-38 23Z" fill="#242032" stroke="none"/>
+   <path d="M221 75q-6 18-3 45 8-11 26-23Z" fill="#ffb5a3" stroke-width="3.4"/>
+   <path d="M370 106q12-16 33-27 4 19-1 51z" fill="#ffbfaa" stroke-width="3.5"/>
+   <path d="M274 95q11 27 23 25l2-30m14 2q-2 21 9 25l9-24" fill="#262034" stroke="none"/>
+   <path d="M211 252c64 24 143 7 172-41l28 28c-25 34-139 61-200 13Z" fill="#ede6e1" stroke="none"/>
+   <path d="M194 185l-26-10m23 24-29 1m188 2 32-6m-30 17 31 7" stroke-width="3.4"/>
+   <ellipse cx="222" cy="208" rx="14" ry="7" fill="#ffb4a0" stroke="none"/>
+   <ellipse cx="327" cy="210" rx="17" ry="7" fill="#ffb4a0" stroke="none"/>
+   <g fill="#211f31" stroke="none">
+     <ellipse cx="232" cy="182" rx="9" ry="13"/>
+     <ellipse cx="309" cy="185" rx="9" ry="13"/>
+     <circle cx="229" cy="178" r="2.6" fill="#fff"/>
+     <circle cx="306" cy="181" r="2.6" fill="#fff"/>
+     <path d="M260 200q-7-7 3-7h10q9 0 3 7l-6 5q-3 2-5 0Z"/>
+   </g>
+   <path d="M267 204c1 10-12 14-18 5m18-5c0 12 15 15 20 5m-68-51 11-2m77 3 11 3" stroke-width="3.6"/>
+   <!-- Headphones, right side -->
+   <g transform="rotate(10 408 190)">
+     <rect x="374" y="135" width="61" height="107" rx="29" fill="#312849"/>
+     <rect x="389" y="142" width="58" height="94" rx="28" fill="#7150ee"/>
+     <path d="M400 175q0-15 15-21" stroke="#bcaaff" stroke-width="4"/>
+     <path d="M422 154q15 4 15 24v24q0 17-15 22" stroke="#5031c7" stroke-width="5"/>
+     <use href="#shine" transform="translate(417 189) scale(.8)" fill="#ffda62" stroke-width="3.5"/>
+   </g>
+   <!-- Laptop -->
+   <path d="M192 380h206v8q0 12-16 12H197Z" fill="#c3b4f8"/>
+   <path d="M116 241h167q13 0 17 13l47 146H162l-55-144q-4-15 9-15Z" fill="#fff"/>
+   <path d="M106 241h163q16 0 20 14l48 145H168q-15 0-20-15l-51-128q-4-16 9-16Z" fill="#bba9ff"/>
+   <path d="m106 253 49 128q3 10 15 10h153" stroke="#d8cdff" stroke-width="5"/>
+   <path d="m198 309-15 11 22 11m26-22 21 11-14 11m-20-30-1 39" stroke-width="6.8"/>
+   <path d="m270 351 8 11 14-1-7 11 6 12-13-4-9 8-1-13-12-6 13-4Z" fill="#ffdb59" stroke-width="3.2"/>
+   <path d="M120 262h19" stroke-width="3"/>
+   <path d="M420 218c-2 48 52 59 44 119-5 41-53 34-54 59m0 1q-2 32-39 25c-24-5-43-6-55 0" stroke-width="3.2"/>
+   <!-- Coffee and desk -->
+   <path d="M55 333q-34-12-31 16 3 21 36 19" stroke-width="13"/>
+   <path d="M55 333q-34-12-31 16 3 21 36 19" stroke="#ffda5c" stroke-width="5"/>
+   <path d="M47 319h69q-2 77-20 81H68q-19-4-21-81Z" fill="#ffda5b"/>
+   <path d="M55 329q2 41 10 52" stroke="white" stroke-width="4"/>
+   <path d="M77 350q-2-8 2-9m14 9q-2-8 2-9m-17 20q8 8 15 0" stroke-width="3.8"/>
+   <path class="doodle" d="M68 302c11-16-21-21-5-41m22 38c10-11-5-15-1-24" stroke-width="3.4"/>
+   <path d="M24 401h512m-393 13h96m15 0h8M8 401h3m540 0h13"/>
+   <!-- Margin doodles -->
+   <g class="doodle" transform="translate(101 117) rotate(-13)" stroke-width="6">
+     <path d="M-19-14-36 0l17 14M19-14 36 0 19 14M7-23-7 23"/>
+   </g>
+   <path d="m467 61 38-19-12 27 21-1-44 42 9-29-24 4Z" fill="#ffda5b" stroke-width="3.8"/>
+   <use href="#shine" transform="translate(127 207) scale(1.03)" fill="#ffda5b" stroke-width="3.7"/>
+   <use href="#shine" transform="translate(502 182) scale(.99)" fill="white" stroke-width="3.7"/>
+   <use href="#shine" transform="translate(154 53) scale(.57)" fill="#8160fa" stroke-width="5"/>
+   <path class="doodle" d="m66 186-6 12m-3-9 12 5m390-57 8-6m0 23 13-3m-26-28 2-8" stroke-width="3.6"/>
+ </g>
+</svg>
